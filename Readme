@@ -1,0 +1,4 @@
+First (python -m streamlit run app.py)
+To install-pip inatall Streamlit
+          -pip inatall Matplotlib 
+           -pip inatall hmmlearn
